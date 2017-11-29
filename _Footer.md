@@ -1,1 +1,1 @@
-Also check the [blog](https://datadigger.wordpress.com) for latest news on DataDigger
+Also check the [blog](https://datadigger.wordpress.com) for the latest news on DataDigger
