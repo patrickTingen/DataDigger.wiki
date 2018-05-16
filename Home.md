@@ -1,7 +1,7 @@
 # Welcome to the DataDigger wiki
 
-In this wiki you will find technical information on the DataDigger. Please check back later when this section has grown.
+In this wiki you will find technical information on the DataDigger. If you want to adapt the DataDigger to your needs or if you are experiencing problems, this wiki might offer a solution. 
 
-![](https://raw.githubusercontent.com/wiki/patrickTingen/DataDigger/img-home/DataDigger-23.png)
+If not, please create a [new issue](https://github.com/patrickTingen/DataDigger/issues/new)
 
 ![](img/home/datadigger-23.png)
