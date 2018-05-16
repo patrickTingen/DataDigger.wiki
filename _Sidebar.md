@@ -1,11 +1,11 @@
 ## Problems
 
 * [I am stuck on v9](DataDigger-for-v9)
-* [I want to strict compile](StrictCompile.md)
-* [I cannot compile](CannotCompile.md)
+* [I want to strict compile](StrictCompile)
+* [I cannot compile](CannotCompile)
 
 ## Customization
 
 * [CustomDump](CustomDump)
-* [CustomFormat](CustomFormat.md)
-* [CustomShowField](CustomShowField.md)
+* [CustomFormat](CustomFormat)
+* [CustomShowField](CustomShowField)

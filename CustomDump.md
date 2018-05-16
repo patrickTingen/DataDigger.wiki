@@ -1,5 +1,3 @@
-#CustomDump
-
 This hook enables you to perform extra actions or checks when dumping a record to disk. Datadigger makes a backup of any change you make (unless it is turned off in the settings). The signature of the procedure is this:
 
 ![](img/customdump/customdump-1.png)
