@@ -1,4 +1,4 @@
-The DataDigger has a lot of hooks that can be used to tweak its behaviour. The easiest way of getting a list of the available hooks is by renaming the file 'myDataDigger.txt' that is part of the distribution of DataDigger to 'myDataDigger.p'. 
+The DataDigger has a lot of hooks that can be used to tweak its behaviour. The easiest way of getting a list of the available hooks is by renaming the file 'myDataDigger.txt' that is part of the distribution of DataDigger to 'myDataDigger.p'.
 
 By renaming it to myDataDigger.p, it will be found by DataDigger when it starts. It is basically a library with extra procedures that will be executed on certain points. 
 

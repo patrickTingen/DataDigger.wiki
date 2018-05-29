@@ -2,12 +2,12 @@ This hook enables you to change the display format that DataDigger uses to show 
 
 If – for example – you have a price field in the database that was defined with 2 decimals:
 
-![](customize-CustomFormat-1.png)
+![](Customize--CustomFormat-1.png)
 
 And you want it to have 3 decimals, you could program this in the hook:
 
-![](customize-CustomFormat-2.png)
+![](Customize--CustomFormat-2.png)
 
 When you run the DataDigger, your format is now using 3 decimals:
 
-![](customize-CustomFormat-3.png)
+![](Customize--CustomFormat-3.png)

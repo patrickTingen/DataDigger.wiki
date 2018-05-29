@@ -2,14 +2,14 @@ This hook enables you to change the default visibility of a field. This can come
 
 In our database, a lot of extra fields were added for those cases when we needed extra fields (database changes were not as cheap as today). But most of the times I don't want to see those fields in my databrowse. When I open DataDigger it looks like this:
 
-![](customize-CustomShowField-1.png)
+![](Customize--CustomShowField-1.png)
 
 Note my extra 'State__char' fields. If I wanted to disable them by default, my hook would look like this:
 
-![](customize-CustomShowField-2.png)
+![](Customize--CustomShowField-2.png)
 
 If I start DataDigger again, it now looks like this:
 
-![](customize-CustomShowField-3.png)
+![](Customize--CustomShowField-3.png)
 
 But off course, if you like, you can still enable them manually.
