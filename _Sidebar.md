@@ -3,6 +3,7 @@
 * [Expand the query editor](Howto/ExpandQueryEditor)
 * [Start DataDigger readonly](Howto/ReadOnlyDigger)
 * [Filter tables](Howto/FilterTables)
+* [Customize DataDigger](Howto/Customize)
 
 ## Problems
 
