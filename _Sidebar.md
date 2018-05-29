@@ -5,7 +5,7 @@
 * [Filter tables](Howto/FilterTables)
 * [Customize DataDigger](Howto/Customize)
 
-hallo
+Hallo
 
 ## Problems
 
