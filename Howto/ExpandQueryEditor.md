@@ -1,6 +1,6 @@
 In its simples form, the query editor is a single fill-in just under the table and field / index browse:
 
-![](img/ExpandQueryEditor-1.png)
+![](../img/ExpandQueryEditor/ExpandQueryEditor-1.png)
 
 If you press the “Where” button (the most left button in the red rectangle) you can enter the extended query editor:
 
