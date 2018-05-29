@@ -2,7 +2,7 @@ If you would like to give your users access to the data, but do not want them to
 
 You can do that by changing your startup link. Instead of starting datadigger.p you should run datareader.p. This program will disable all actions that could possibly create, modify or delete data or definitions. When you start in read-only mode, you will see a warning:
 
-![](../img/ReadOnlyDigger/ReadOnlyDigger-1.png)
+![]({{"/img/ReadOnlyDigger/ReadOnlyDigger-1.png"}})
 
 In the menu, the options for Procedure Editor, Data Dictionary and Data Administration functions in the menu are blocked:
 
