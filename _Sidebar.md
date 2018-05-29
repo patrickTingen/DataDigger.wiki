@@ -1,18 +1,18 @@
 ## How to...
 
-* [Expand the query editor](ExpandQueryEditor)
-* [Start DataDigger readonly](ReadOnlyDigger)
-* [Filter tables](FilterTables)
+* [Expand the query editor](Howto/ExpandQueryEditor)
+* [Start DataDigger readonly](Howto/ReadOnlyDigger)
+* [Filter tables](Howto/FilterTables)
 
 ## Problems
 
-* [I am stuck on v9](DataDigger-for-v9)
-* [I want to strict compile](StrictCompile)
-* [I cannot compile](CannotCompile)
+* [I am stuck on v9](Problems/DataDigger-for-v9)
+* [I want to strict compile](Problems/StrictCompile)
+* [I cannot compile](Problems/CannotCompile)
 
 
 ## Customization
 
-* [CustomDump](CustomDump)
-* [CustomFormat](CustomFormat)
-* [CustomShowField](CustomShowField)
+* [CustomDump](Customization/CustomDump)
+* [CustomFormat](Customization/CustomFormat)
+* [CustomShowField](Customization/CustomShowField)
