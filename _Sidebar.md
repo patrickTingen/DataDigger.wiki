@@ -1,9 +1,9 @@
 # How to
 
-* [Expand the query editor](../HowTo/ExpandQueryEditor)
-* [Start DataDigger readonly](HowTo/ReadOnlyDigger)
-* [Filter tables](Howto/FilterTables)
-* [Customize DataDigger](Howto/Customize)
+* [Expand the query editor](howto-ExpandQueryEditor)
+* [Start DataDigger readonly](howto-ReadOnlyDigger)
+* [Filter tables](howto-FilterTables)
+* [Customize DataDigger](howto-Customize)
 
 ## Problems
 
