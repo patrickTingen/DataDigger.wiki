@@ -5,8 +5,6 @@
 * [Filter tables](Howto/FilterTables)
 * [Customize DataDigger](Howto/Customize)
 
-Hallo
-
 ## Problems
 
 * [I am stuck on v9](Problems/DataDigger-for-v9)
