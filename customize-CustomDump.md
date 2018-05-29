@@ -1,6 +1,6 @@
 This hook enables you to perform extra actions or checks when dumping a record to disk. Datadigger makes a backup of any change you make (unless it is turned off in the settings). The signature of the procedure is this:
 
-![](Customize--CustomDump-1.png)
+![](Customize-CustomDump-1.png)
 
 DataDigger will call this file with the following parameters:
 
@@ -36,6 +36,6 @@ Note that if you do your own dump, using the filename DD suggests in pcFilename 
 ## Example
 The below example will – in case of a delete action – ask the user whether she still wants to delete the data. To be honest, this is really annoying behavior, but for the sake of giving an example, it will suffice  🙂
 
-![](Customize--CustomDump-2.png)
+![](Customize-CustomDump-2.png)
 
 Note that we use the OUTPUT parameter plContinue for the answer of the user. If she answers NO, then DataDigger will cancel the delete action.
