@@ -1,7 +1,7 @@
 # How to
 
-* [Expand the query editor](ExpandQueryEditor)
-* [Start DataDigger readonly](ReadOnlyDigger)
+* [Expand the query editor](../HowTo/ExpandQueryEditor)
+* [Start DataDigger readonly](HowTo/ReadOnlyDigger)
 * [Filter tables](Howto/FilterTables)
 * [Customize DataDigger](Howto/Customize)
 
