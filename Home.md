@@ -4,4 +4,4 @@ In this wiki you will find technical information on the DataDigger. If you want 
 
 If not, please create a [new issue](https://github.com/patrickTingen/DataDigger/issues/new)
 
-![](img/home/datadigger-23.png)
+![](Home-DataDigger-23.png)
