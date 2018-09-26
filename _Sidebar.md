@@ -10,6 +10,7 @@
 * [I am stuck on v9](Problem-DataDigger-for-v9)
 * [I want to strict compile](Problem-StrictCompile)
 * [I cannot compile](Problem-CannotCompile)
+* [Cannot create dummy db](Problem-CannotCreateDummyDB)
 
 ## Customization
 
