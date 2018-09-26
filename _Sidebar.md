@@ -1,16 +1,18 @@
 # How to
 
-* [Expand the query editor](HowTo-ExpandQueryEditor)
-* [Start DataDigger readonly](HowTo-ReadOnlyDigger)
-* [Filter tables](HowTo-FilterTables)
 * [Customize DataDigger](HowTo-Customize)
+* [Expand the query editor](HowTo-ExpandQueryEditor)
+* [Filter tables](HowTo-FilterTables)
+* [Run uncompiled](HowTo-RunUncompiled.md)
+* [Start DataDigger readonly](HowTo-ReadOnlyDigger)
+* [Use other folder for settings](HowTo-OtherFolderForSettings)
 
 ## Problems
 
-* [I am stuck on v9](Problem-DataDigger-for-v9)
-* [I want to strict compile](Problem-StrictCompile)
-* [I cannot compile](Problem-CannotCompile)
 * [Cannot create dummy db](Problem-CannotCreateDummyDB)
+* [I am stuck on v9](Problem-DataDigger-for-v9)
+* [I cannot compile](Problem-CannotCompile)
+* [I want to strict compile](Problem-StrictCompile)
 
 ## Customization
 
