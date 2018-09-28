@@ -19,3 +19,6 @@
 * [CustomDump](Customize-CustomDump)
 * [CustomFormat](Customize-CustomFormat)
 * [CustomShowField](Customize-CustomShowField)
+* [CustomQuery](Customize-CustomQuery)
+* [GetFilterValue](Customize-FilterValue)
+* [SaveFilterValue](Customize-FilterValue)
