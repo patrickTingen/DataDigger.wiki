@@ -1,5 +1,3 @@
-# Autocompile
-
 Normally DataDigger will autocompile itself when it detects changes in sources or object files. If you do not want this, you can set this in DataDigger.ini:
 
 ```
