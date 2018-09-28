@@ -4,4 +4,5 @@ Normally DataDigger will autocompile itself when it detects changes in sources o
 [DataDigger]
 AutoCompile=no
 ```
+
 Reason to do this might be because you run different Progress versions against the same DataDigger instance. 
