@@ -3,6 +3,7 @@
 * [Customize DataDigger](HowTo-Customize)
 * [Expand the query editor](HowTo-ExpandQueryEditor)
 * [Filter tables](HowTo-FilterTables)
+* [Run uncompiled](HowTo-RunUncompiled.md)
 * [Start DataDigger readonly](HowTo-ReadOnlyDigger)
 * [Use other folder for settings](HowTo-OtherFolderForSettings)
 
