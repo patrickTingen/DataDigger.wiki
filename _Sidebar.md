@@ -7,6 +7,7 @@
 * [Run uncompiled](HowTo-RunUncompiled)
 * [Start DataDigger readonly](HowTo-ReadOnlyDigger)
 * [Use other folder for settings](HowTo-OtherFolderForSettings)
+* [Set the window background color](HowTo-SetWindowBackgroundColor)
 
 ## Problems
 
@@ -23,3 +24,5 @@
 * [CustomQuery](Customize-CustomQuery)
 * [GetFilterValue](Customize-FilterValue)
 * [SaveFilterValue](Customize-FilterValue)
+* [SetWindowTitle](Customize-SetWindowTitle)
+
