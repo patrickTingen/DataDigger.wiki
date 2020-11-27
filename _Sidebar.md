@@ -18,11 +18,14 @@
 
 ## Customization
 
-* [CustomDump](Customize-CustomDump)
-* [CustomFormat](Customize-CustomFormat)
-* [CustomShowField](Customize-CustomShowField)
-* [CustomQuery](Customize-CustomQuery)
+* [Start DataDigger](Customize-StartDataDigger)
+* [Query Open](Customize-QueryOpen)
 * [GetFilterValue](Customize-FilterValue)
 * [SaveFilterValue](Customize-FilterValue)
 * [SetWindowTitle](Customize-SetWindowTitle)
+* [CustomDump](Customize-CustomDump)
+* [CustomFrameColor](Customize-CustomFrameColor)
+* [CustomFormat](Customize-CustomFormat)
+* [CustomShowField](Customize-CustomShowField)
+* [CustomQuery](Customize-CustomQuery)
 
