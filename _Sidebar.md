@@ -1,3 +1,5 @@
+# [Home](Home)
+
 # How to
 
 * [Customize DataDigger](HowTo-Customize)
