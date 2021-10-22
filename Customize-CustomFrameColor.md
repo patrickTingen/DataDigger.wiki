@@ -19,6 +19,8 @@ PROCEDURE customFrameColor:
 END PROCEDURE.    
 ```
 
+See also: [CustomBorderColor](Customize-BorderFrameColor)
+
 Please note:
 
 * The function getDatabaseList is a core-DataDigger function that returns a comma separated list of all connected databases.
