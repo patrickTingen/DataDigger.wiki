@@ -25,7 +25,7 @@
 * [GetFilterValue](Customize-FilterValue)
 * [SaveFilterValue](Customize-FilterValue)
 * [SetWindowTitle](Customize-SetWindowTitle)
-* [CustomBorderColor](Customize-BorderColor)
+* [CustomBorderColor](Customize-CustomBorderColor)
 * [CustomDump](Customize-CustomDump)
 * [CustomFrameColor](Customize-CustomFrameColor)
 * [CustomFormat](Customize-CustomFormat)
